@@ -1,0 +1,9 @@
+project: savantenvs/tulipcc
+target: amy-message
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/amy-message/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_amy_message
+    libfuzzer: true
+    timeout: 10

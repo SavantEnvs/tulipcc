@@ -1,0 +1,8 @@
+# Build-context pruning for mayhem/Dockerfile: local build output and fuzzer artifacts only.
+# .git and the submodule checkouts stay in the context (the image carries the full tree).
+mayhem/build
+crash-*
+timeout-*
+leak-*
+oom-*
+ctrf-report.json
